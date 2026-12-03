@@ -1,0 +1,5 @@
+# Open MPI hostfile: one line per machine, slots = number of CPU cores that machine offers.
+# Replace the example addresses with the machines of your group, then copy this file to every node.
+10.1.11.1 slots=4
+10.1.11.2 slots=4
+10.1.11.3 slots=8
